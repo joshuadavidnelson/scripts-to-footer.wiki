@@ -1,6 +1,6 @@
 Scripts-To-Footer strives to be developer-friendly, allowing you the ability to customize the behavior. For instance, the plugin has a few filters that can be employed to manually set the behavior of the plugin. Below are a few examples.
 
-## Custom Post Type Support
+### Custom Post Type Support
 
 The `scripts_to_footer_post_types` filter can be used to change the post types the plugin is applied to (it applies to pages and posts by default). 
 
@@ -27,7 +27,7 @@ function stf_remove_post_type( $post_types ) {
 add_filter( 'scripts_to_footer_post_types', 'stf_remove_post_type' );
 ```
 
-## Excluding Pages/Posts Via Filter
+### Excluding Pages/Posts Via Filter
 As of version 0.5 you can either use the checkbox option to disable the plugin's action on a specific page/post, or you can utilize a filter. The filter also passes the post/page id, which might be useful for more advanced development. For example:
 
 ```php
@@ -40,7 +40,7 @@ function stf_exclude_my_page( $exclude_page, $post_id ) {
 add_filter( 'scripts_to_footer_exclude_page', 'stf_exclude_my_page' );
 ```
 
-## Place a script in the header (aka "exlcude" from Scripts-to-Footer)
+### Place a script in the header (aka "exlcude" from Scripts-to-Footer)
 
 Some scripts really want to be placed in the header, because they need to occur on the page load prior to another piece of code in the body (for example, many slider plugins or "lightbox" style effects may require jquery to load in the header). It's important to realize that by doing the below fix, any other plugins you activate that require jQuery to load their scripts might not function until you manually add them to the list, because this tells WordPress that jQuery (in this example) is not loaded, so all scripts dependent upon it will not load.
 
