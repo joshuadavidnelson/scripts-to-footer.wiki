@@ -50,7 +50,7 @@ function stf_exlude_my_page( $value, $page_id ) {
 }
 ```
 
-**Depreciated:** As of version 0.6 the following filters are *depreciated* and, while currently supported, they may not be supported in future release, use at your own risk:
+**Deprecated:** As of version 0.6 the following filters are *deprecated* and, while currently supported, they may not be supported in future release, use at your own risk:
  * `scripts_to_footer_exclude_page` Used to return a true value to *exclude* a page/post from the plugin. Now only runs if `is_singular()` or `is_page()` returns true. See the `stf_include` filter for the replacement.
 
 ### Keeping Scripts in the Header
